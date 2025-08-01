@@ -1,0 +1,717 @@
+{
+  "title": "What is Cloud Equate?",
+  "uploadedData": "Uploaded Data",
+  "footer": {
+    "copyRight": "Copyright",
+    "allRights": "Cloud Equate. All Rights Reserved",
+    "contactus": "CONTACT ",
+    "followus": "FOLLOW ",
+    "language": "LANGUAGE",
+    "phone": "Phone :",
+    "email": "Email:",
+    "email1": "Email",
+    "address": "Address:",
+    "addressdetail": "Level 39 Marina Bay Financial Centre, Tower 210 Marina Boulevard Singapore 018982",
+    "content": "We are a passionate team of ERP and cloud technology experts dedicated to helping businesses succeed in the ever-evolving digital landscape.",
+    "content1": " Software Provided By:​ ",
+
+    "content2": " ​KAIZEN BLUE PTE. LTD.",
+    "contentp2": "​UEN: 201723447Z ",
+    "content3": "workload ",
+    "product": "Product ",
+    "pricing": "Pricing ",
+    "features": "Features",
+    "intigrations": "Integrations"
+  },
+  "menu": {
+    "home": "Home",
+    "about": "About",
+    "contact": "Contact",
+    "login": "Login",
+    "dashboard": "Dashboard",
+    "find_and_compare": "Quick Compare",
+    "logout": "Logout"
+  },
+  "common": {
+    "messages": {
+      "error": {
+        "emailRequired": "Email is Required",
+        "invalidEmail": "Invalid email address",
+        "mustCompanyEmail": "Must be a corporate email",
+        "applicationNumberInDr": "DR. number should be equal too, or less than selected in primary.",
+        "emailnotexist": "Email doesn't exist"
+      },
+      "success": {}
+    },
+    "button": {
+      "submit": "Submit",
+      "back": "Back",
+      "goHome": "Go Home",
+      "edit": "Edit",
+      "delete": "Delete",
+      "upload": "Upload"
+    }
+  },
+  "pages": {
+    "loadTemplate": {
+      "primaryRegion": "Primary",
+      "backupRegion": "Backup",
+      "error": "Please select a package before loading a template.",
+      "primaryregion_error": "Please select the primary region before loading a template.",
+      "backupregion_error": "Please select the backup region before loading a template.",
+      "NoPackageExist": "No Package Exist",
+      "systemInfo": "System Info",
+      "LoadTemplateHeading": "Load Template",
+      "loadtitle": "Automatically generate a report from our templates below.",
+      "vendor": "Cloud Vendor",
+      "select-region": "Select Regions",
+      "archi": "Architecture",
+      "package": "Package Sizing",
+      "button": "Create Custom Report",
+      "loadTempBtn": "Load Template"
+    },
+    "ArchiOptions": {
+      "SAP": "SAP_RISE",
+      "SAP-Rise": "SAP RISE",
+      "HIGHAVB": "HIGH_AVAILABILITY",
+      "highAvb": "High Availability",
+      "COST": "COST_OPTIMIZED",
+      "Cost": "Cost Optimized"
+    },
+    "home": {
+      "title-main": "Infrastructure Design and Pricing on Cloud",
+      "title1": "CLOUD EQUATE",
+      "title2": "Compare and estimate Infrastructure",
+      "title3": "ON CLOUD​",
+      "description1": "Explore your infrastructure options and make an informed choice for your cloud hosting partner. ​",
+      "description": "Design and analyze cost for your custom landscape or choose from our industry templates",
+      "sizeReportUpload": "Sizing Report Upload",
+      "sizeReportContent": "User-Friendly. Precise. Verified.",
+      "sizeReportContenttext": "Compare costs on verified infrastructure across all major platforms. Leverage insights for negotiating optimal deals.",
+      "button": {
+        "continueWithoutSizing": "Continue without sizing file"
+      },
+      "get": "  Get Started Now",
+      "configure": "Configure & Infrastructure Estimate",
+      "configdescrition": "Combine compute, storage, networking, tools, and more to match your workload requirements. Explore the benefits and free extras like and",
+      "howitwork": " How It Works",
+      "cloudway": "Give your Business the ",
+      "edge": "Cloudways Edge",
+      "howitworkdescrition": "Streamlined Cloud Architecture and Cost Evaluation: Harness real-time pricing data from top cloud hosting providers to embark on a guided journey toward certified infrastructure and tailored configurations, empowering you to effortlessly analyze and compare costs aligned with landscape.​",
+      "partner": "Verified Platform Infrastructure",
+      "partnerdescription": "A simple interface to estimate  on Cloud spend. Cloud Equate selects only verified infrastructure options &  recommends best practice choices. ",
+      "ourPartner": "Compare across the major",
+      "Available": "Available Cloud Providers  ",
+      "ComingSoon": "Coming Soon Our New Platforms",
+      "platformvendors": "platform vendors",
+      "email": "SUBSCRIBE",
+      "emailsubtitle": "Subscribe to updates.",
+      "step1": "Select Files",
+      "addMore": "Add More",
+      "card1": " Upload ",
+      "cardtitle": "",
+      "or": "OR",
+      "addTier": "Add Tier",
+      "createSystems": "Manually Create",
+      "step1Title": "Upload HANA sizing reports",
+      "card1description": "Upload your existing infrastructure in csv format and our AI will map your infrastructure to cloud compute instances.​",
+      "carddescription1": "​or enter your requirements ",
+      "carddescription": "",
+      "dragDrop": "Batch Upload Sizing Reports",
+      "step1ContactYourAdministator": "Contact your administrator and request HANA sizing report following Note 1872170 in text format. Here is a detailed",
+      "step1Post": "step by step blog post",
+      "step1Generate": "on how to generate the report. You may also manually input your HANA sizing information if you have it.",
+      "step2": "Guided Design ",
+      "step2title": "",
+      "step2Title": "Guided Design ",
+      "step2Description": "Follow the prompts to gather your requirements​",
+      "step3": "Generate pricing ",
+      "step3title": "report",
+      "step3Title": "Generate Report",
+      "step3EmailYourPrice": "Generate your pricing reports. Go negotiate.​",
+      "step3ContactForm": "Contact Form",
+      "step3Support": "to get support negotiating the best deal for your requirements.",
+      "uploadTitle": "  Upload Sizing Reports. Drag and drop them into the section below or browse your computer using the upload. If you do not have sizing reports you can manually provide us system information on the next step.",
+      "message": {
+        "success": {
+          "fileUpload": "File has been uploaded successfully.",
+          "emailSaved": "Email has been saved successfully"
+        }
+      }
+    },
+    "about": {
+      "title": "What is Cloud Equate?",
+      "description": "Cloud Equate is a web app that enables you to easily compare cost base for comparable infrastructure to operate your landscape on the cloud.",
+      "aboutCloudEquate": {
+        "title": "ABOUT CLOUD EQUATE",
+        "content": "Navigating the complexities of infrastructure design can be daunting, especially for companies aiming to migrate their solutions onto the cloud for the first time. At CloudEquate we simplify this process. Our innovative product empowers any power user of IT professional to design and price  infrastructures effortlessly, even without specialist skills. Reports can be shared directly with procurement for negotiation and amendments to the design can automatically keep you synchronised on your infrastructure Bill of Materials ensuring nothing gets lost and you get the right result at the best available price.",
+        "button": "Get Started for Free"
+      },
+      "aboutSimplifyingSap": {
+        "title": "SIMPLIFYING INFRASTRUCTURE DESIGN",
+        "content": "CloudEquate transforms the complicated into the manageable. Whether you're considering a migration with RISE or maintaining an on-premise license to be migrated, we provide a guided process that ensures you select the most efficient and supported infrastructure for your landscape. Our unique platform is the only one in the market that integrates real-time price checking across Google Cloud Platform, Amazon Web Services, and Microsoft Azure, adhering to the principles of 'the frugal architect' where cost is a primary consideration without sacrificing performance."
+      },
+      "aboutWhyCloudEquate": {
+        "title": "WHY CLOUD EQUATE?",
+        "card1": {
+          "title": "Simplicity and ",
+          "title2": "Speed",
+          "content": "Our user-friendly interface comes with guided procedures and best practice templates, making it easy for anyone familiar with systems to design a tailored infrastructure within a few clicks."
+        },
+        "card2": {
+          "title": "Cost Transparency ",
+          "title2": "and Comparison",
+          "content": "Instantly compare costs across different vendors and make informed decisions based on the latest pricing data thanks to our robust integration with cloud vendor APIs."
+        },
+        "card3": {
+          "title": "Continuous  ",
+          "title2": "Updates",
+          "content": "We leverage live updates from cloud services to ensure that our tool reflects the most current and relevant data, enhancing your decision-making process. You can elect to be notified of new infrastructure or price reductions on your configured reports."
+        }
+      },
+      "lookingAhead": {
+        "title": "LOOKING AHEAD",
+        "content": "Our roadmap includes integrating with major enterprise architecture tools, enhancing our capabilities, and expanding our reach within the industry. We're committed to continuous improvement and innovation to meet the evolving needs of our users.",
+        "button": "Get Started for Free"
+      },
+      "aboutEmail": {
+        "title": "Ready to transform how you architect your infrastructure?",
+        "content": "Simply provide your company email, and gain immediate access to our product at no cost. Join us in simplifying the complex and embark on your journey to the cloud with confidence."
+      }
+    },
+    "contact": {
+      "title": "Contact Us",
+      "description": "Have questions or need assistance with your cloud cost comparison? Get in touch with us! Whether you're exploring options across AWS, Google Cloud, or Microsoft Azure, we're here to help you make informed decisions. Simply reach out using the form below, and our team will be happy to assist with your cloud technology needs.",
+      "form": {
+        "name": "Name",
+        "email": "Email",
+        "phone": "Phone",
+        "message": "Write your message"
+      },
+      "registerYourAccount": "Register your account",
+      "button": {
+        "sendMessage": "Send Message"
+      },
+      "message": {
+        "success": {
+          "thankyou": "Thank you for contacting us. We have received your email and will get back to you as soon as possible."
+        },
+        "validation": {
+          "email": "Email is required",
+          "name": "Name is required",
+          "message": "Message is required",
+          "phoneNumber": "Phone number is required",
+          "invalidPhoneNumber": "Phone number must be (###-####-####)",
+          "invalidEmail": "Invalid email address"
+        }
+      }
+    },
+
+    "login": {
+      "title": "Sign in",
+      "companyEmail": "Company Email",
+      "description": "Please enter your email address to login into infrastructure pricing calculator.",
+      "donthaveaccount": "Don't have an account?",
+      "signupnow": "Sign up now",
+      "form": {
+        "email": "Enter your email address"
+      },
+      "button": {
+        "login": "Login"
+      },
+      "otp": {
+        "title": "OTP Verification",
+        "description": "Please enter the One Time Password sent to your email address.",
+        "form": {
+          "otp": "One Time Password",
+          "timeleft":"Time Remaining",
+          "recieve":" Didn't receive code?",
+          "resendotp":" Resend OTP"
+        },
+        "button": {
+          "backToLogin": "Back Login"
+        },
+        "message": {
+          "validation": {
+            "otp": "OTP is required",
+            "otpMust": "OTP must be 6 digits"
+          }
+        }
+      },
+      "slider": {
+        "title": "Introducing new features",
+        "description1": "CloudEquate provided by Kaizen Blue. Book your free on Cloud consultation and let the experts provide you guidance on Cloud Journey.",
+        "description2": "Negotiating RISE deal? Get cost estimates from the source RISE template architectures.",
+        "description3": "What platform provides you the most advantage? Find out with CloudEquate."
+      },
+      "message": {
+        "success": {
+          "otpSent": "Thank you for using our service! An OTP (One-Time Password) has been sent to your email address.",
+          "loggedIn": "Login Successful! Welcome back!"
+        },
+        "validation": {
+          "email": "Email is required",
+          "invalidEmail": "Invalid email address"
+        }
+      }
+    },
+    "manualInput": {
+      "form": {
+        "sid": "SID",
+        "sapsCategory": "Category",
+        "memoryRequirement": "Memory Required",
+        "memoryRequirementAfterOptimization": "With Optimization",
+        "memoryRequirementForShadowInstance": "Shadow Instance",
+        "reportname": "Report Name",
+        "pakagesizename": "Package Szie Name (unique)",
+        "tier": "Tier",
+        "add": "Add SID",
+        "selectTier": "Select Tier"
+      },
+      "button": {
+        "sendMessage": "Send Message"
+      },
+      "message": {
+        "success": {
+          "filledDetailSaved": "Your filled information has been saved successfully.",
+          "Deleted": "Tier deleted successfully."
+        },
+        "validation": {
+          "enterSid": "Enter SID",
+          "entermemoryrequirment": "Enter Memory",
+          "sid": "SID is required",
+          "sidAlphanumeric": "Special characters are not allowed",
+          "sapsCategory": "Saps Category is required",
+          "minimumLength": "Minimum length must be 3 characters",
+          "maximumLength": "Maximum length must be 3 characters",
+          "memoryRequired": "Memory is required",
+          "memoryNumberOrDecimal": "Memory must be a number or decimal value",
+          "withOptimizationNumberOrDecimal": "With Optimization must be a number or decimal value",
+          "shadowInstanceNumberOrDecimal": "Shadow Instance must be a number or decimal value",
+          "tier": "Tier is required",
+          "tierNameAlphanumeric": "Tier name may be consist of  Alphabets or alphanumeric characters"
+        }
+      }
+    },
+    "register": {
+      "title-register": "Register",
+      "description": "Please register to proceed. We do not and will never share your information with anybody",
+      "form": {
+        "firstName": "First Name",
+        "lastName": "Last Name",
+        "enterfirstName": "Enter the First Name",
+        "enterlastName": "Enter the Last Name",
+        "companyEmail": "Company Email",
+        "jobTitle": "Job Function",
+        "companyName": "Company Name",
+        "agreeTo": "Agree To",
+        "termsConditions": "Terms and Conditions",
+        "hearAboutFunding": "Sign up to here latest offers and discounts",
+        "signup": "Sign Up",
+        "freeuse": "100% Free to Use",
+        "duplicate": "Already have an Account?"
+      },
+      "button": {
+        "register": "Register"
+      },
+      "message": {
+        "success": {
+          "thankyou": "Thank you for contacting us. We have received your email and will get back to you as soon as possible.",
+          "registerSuccessfully": "Thank you for signing up for our application! Your registration completed successfully.",
+          "norecordfound": " No Record Found"
+        },
+        "validation": {
+          "name": "Name is required",
+          "companyEmail": "Company Email is required",
+          "invalidEmail": "Invalid email address",
+          "jobTitle": "Job Function is required",
+          "companyName": "Company Name is required",
+          "agreeToTermCondition": "You must agree to the terms and conditions"
+        }
+      }
+    },
+    "termCondition": {
+      "termtitle": "Terms and Conditions",
+      "introduction": "Introduction",
+      "introductionDescription": "These Cloud Equate Terms and Conditions (the \"Terms\") govern your use of the online pricing calculator provided by [Kaizen Blue] (the \"Service\"). By using the    Service, you agree to be bound by these Terms. If you do not agree to these Terms, you may not use the Service.",
+      "useOfService": "Use of the Service",
+      "useOfServiceDescription": "You may use the Service only for lawful purposes and in accordance with these Terms. The Service is intended for use by businesses and other commercial entities, and is not intended for consumer use.",
+      "accuracyOfInformation": "Accuracy of Information",
+      "accuracyOfInformationDescription": "The pricing information provided by the Service is based on the information you provide and is for general informational purposes only. Kaizen Blue makes no representations or warranties about the accuracy of the pricing information provided by the Service.",
+      "limitationOfLiability": "Limitation of Liability",
+      "limitationOfLiabilityDescription": "In no event shall Kaizen Blue be liable for any damages arising out of or in connection with the use of the Service, including but not limited to direct, indirect, incidental, punitive, and consequential damages.",
+      "changeOfTerms": "Changes to the Terms",
+      "changeOfTermsDescription": "Kaizen Blue reserves the right, at its sole discretion, to modify or replace these Terms at any time. Your continued use of the Service following the posting of any changes to these Terms constitutes acceptance of those changes.",
+      "contactUs": "Contact Us",
+      "contactUsDescription": "If you have any questions about these Terms, please contact us at support@kaizenblue.io"
+    },
+    "notFound": {
+      "notFound": "404",
+      "pageNotFound": "Page not found.",
+      "opps": "Opps!",
+      "pageDoesNotExists": "The page you’re looking for doesn’t exist.",
+      "norecordfound": " No Record Found"
+    },
+
+    "reports": {
+      "tableHead": {
+        "SID": "Report Name",
+        "reportFile": "Platform",
+        "status": "Status",
+        "region": "Region",
+        "memoryRequirement": "Memory Requirement",
+        "modifiedAt": "Last Modified",
+        "paymentoption": "Payment Option",
+        "completedAt": "Completed At",
+        "amount": "Total Amount",
+        "isCompleted": "Completed",
+        "action": "Action",
+        "tier": "Tier",
+        "name": "Name",
+        "Sid": "SID",
+        "memory": "Memory",
+        "createNewReport": " Create New Report",
+        "reports": "Reports"
+      },
+      "editReport": {
+        "uploadedData": "Uploaded Data",
+        "cloudVendor": "Step 1",
+        "vendor": "Select Vendor",
+        "dbServerSelection": "Step 2",
+        "applicationServerSelection": "Step 3",
+        "primaryRegion": "Primary Region",
+        "disasterRecoveryRegion": "Disaster Recovery Region",
+        "deleteTier": "Delete Tier"
+      },
+      "cloudVendor": {
+        "options": "Options",
+        "cloudPlatformSelection": "Cloud Platform Selection",
+        "validationError": "Primary Region and Recovery Region should not be same",
+
+        "cloudPlatformSelectionLabel": {
+          "primaryRegion": "Primary Region",
+          "disasterRecoveryRegion": "Disaster Recovery Region",
+          "reportError": "Report name cannot be empty.",
+          "primaryError": "Primary region is required.",
+          "regionerror": " Please select the primary region first.",
+          "backupregionError": "Backup region is required when DR is included.",
+          "locationInfo": "Location information is not available for these regions.",
+          "drRegion": "Disaster recovery region is",
+          "km": "km away from the primary region.",
+          "appError": "Application Server is required.",
+          "DeleteRecord": "Delete Record",
+          "DeleteRecordTitle": " Are you sure you want to Change Vendor? Record will be Lost and cannot be recovered."
+        },
+        "optionsLabel": {
+          "includeHA": "Include HA?",
+          "cleanUp": "Clean Up?",
+          "caterForShadowInstance": "Cater for Shadow Instance?",
+          "includeDR": "Include DR?",
+          "includeLicense": "Include License"
+        },
+        "message": {
+          "dataDeleted": "Data deleted successfully."
+        }
+      },
+      "dbServerSelection": {
+        "databaseInstanceType": "Database Instance Type",
+        "minimumInstanceTypeIs": "Minimum instance type is",
+        "recommendationAlert": "No suitable instance types are available for your selected cloud vendor and backup region.Please contact us for assistance in negotiating availability with your cloud vendor.",
+        "cpuCount": "CPU Count",
+        "memorySize": "Memory Size",
+        "delete": "Delete System",
+        "addSid": "Add System",
+        "copy": "Copy System",
+        "primary": "Primary",
+        "addAppServer": "Add App Server",
+        "instance": "Instance",
+        "cpu": "CPU(GB)",
+        "ram": "RAM(GB)",
+        "storage": "Storage(GB)",
+        "storageType": "Storage Type",
+        "storageCode": "Storage Code",
+        "os": "OS",
+        "count": "Count",
+        "app": "App",
+        "dr": "DR"
+      },
+      "applicationServerSelection": {
+        "applicationServerSelection": "Application Server Selection",
+        "applicationServerCapacity": "Application Server Capacity",
+        "applicationServerInstanceType": "Application Server Instance Type",
+        "numberOfApplicationServers": "Number of Application Servers",
+        "numberOfApplicationServersInDR": "Number of Application Servers in DR",
+        "selectAVendorAndRegionFirst": "Select a vendor and region first",
+        "applicationServerdrInstanceType": "Application Server DR Instance Type"
+      },
+      "instanceSelection": {
+        "cloudOptions": "Step 4",
+        "operatingSystem": "Operating System",
+        "hanaDb": "Hana DB",
+        "applicationServer": "Application Server",
+        "osLicenseModel": "OS License Model",
+        "tenancy": "Tenancy",
+        "purchaseOption": "Purchasing Option",
+        "reservationTerm": "Reservation Term",
+        "paymentOption": "Payment Option"
+      },
+      "stepper": {
+        "saveAndNext": "Save & Next",
+        "previous": "Back",
+        "submit": "Submit",
+        "Next": "Next",
+        "reportgeneration": "Submit"
+      },
+      "quotation": {
+        "tier": "Tier",
+        "sid": "Label",
+        "region": "Region",
+        "instance": "Server",
+        "purpose": "Purpose",
+        "qualtity": "Quantity",
+        "cpu": "CPU",
+        "memory": "Memory",
+        "storage": "Storage",
+        "hour": "Total Hours:",
+        "quantites": "Total Quantity:",
+        "hours": "Price(Hours)",
+        "quantity": "Price(Quantity)",
+        "os": "OS",
+        "total": "TOTAL",
+        "save": "Save",
+        "saveAs": "Save As",
+        "reportNameRequired": "Report name required",
+        "enterReportName": "Enter report name",
+        "pricingReport": "Bill of Materials",
+        "reportNameMinValue": "minimum 3 values Required",
+        "reportNameMaxValue": "maximum 3 values Required",
+        "close": "Close",
+        "entersid": "Enter Label",
+        "totalCost": "Total Cost:",
+        "emailrequire": "Email is required",
+        "validemail":"Enter a valid email address.",
+        "back": "Back"
+      },
+      "pricingReport": {
+        "pricingReportFilter": "Pricing Report Filter",
+        "purchaseOption": "Purchasing Option",
+        "onDemand": "On Demand",
+        "onDemand1": "EC2 Instance Savings Plan",
+        "onDemand2": "Standard Reserved Instances",
+        "commitment": "Commitment Usage",
+        "none": "None",
+        "oneYear": "One Year",
+        "threeYear": "Three Years",
+        "payAsYouGo": " Pay as you go",
+        "1yearSavingPlan": "1 Year Savings Plan",
+        "3yearSavingPlan": "3 Years Savings Plan",
+        "1YearReserved": "1 Year Reserved",
+        "3YearReserved": "3 Years Reserved",
+        "reservationTerm": "Reservation Term",
+        "1Year": "1 Year",
+        "3Year": "3 Years",
+        "paymentoption": "Payment Option",
+        "noUpfront": "No Upfront",
+        "partialUpfront": "Partial Upfront",
+        "allUpfront": "All Upfront",
+        "monthly": "Monthly",
+
+        "message": {
+          "reportsave": "Report saved successfully.",
+          "resportshare": "Report sent successfully.",
+          "reportdel": "Report deleted successfully.",
+          "reportclone": "Report cloned successfully."
+        }
+      }
+    },
+
+    "compare": {
+      "compare-title": "Find and Compare Infrastructure",
+      "compare": "Compare ",
+      "Region": "Region",
+      "Instance": "Instance",
+      "CPU": "CPU",
+      "RAM": "RAM",
+      "gcpRegion": "GCP Region",
+      "azureRegion": "Azure Region",
+      "awsRegion": "AWS Region",
+      "cloudProvider": "Cloud Provider",
+      "InstanceType": "Instance Type",
+      "InstanceTypeAWS": "AWS Instance",
+      "InstanceTypeGCP": "    Google Cloud VM",
+      "InstanceTypeAZURE": "Azure VM",
+      "GB": "GB",
+      "OS": "OS",
+      "Price": "Price",
+      "perhour": "per hour",
+      "recommendation": "RECOMMENDATION",
+      "noRecomendation": "No Recomendation Found",
+      "azure": "AZURE",
+      "operatingSystem":"OS"
+    },
+
+    "sap_rise":{
+      "sap_rise": "Sap Rise",
+      "search": "Search",
+      "show": "Show",
+      "add": "Add",
+      "back": "Back",
+      "system_size": "System Size",
+      "selection": "Selection",
+      "tableHead": {
+        "ID": "ID",
+        "serviceName": "Service Name",
+        "action": "Action",
+        "usage_tire": "Usage Tier",
+        "system_tire_prod": "System Tier PROD",
+        "system_tire_non_prod": "System Tier Non-PROD",
+        "selection": "Selection"
+      },
+      "radio": {
+        "prod_label": "Prod",
+        "prod_value": "prod",
+        "non_prod_label": "Non-Prod",
+        "non_prod_value": "non_prod"
+      }
+    },
+
+    "expiry": {
+      "title": "Session expired",
+      "subtitle": "Your session is expired. Please login again to continue.",
+      "button": "Log In"
+    },
+    "Infrastructure": {
+      "addInstance": "Add Instance"
+    }
+  },
+
+  "loadTemplate": {
+    "heading": "Load Template",
+    "para": "Automatically generate a report from our templates below.",
+    "cloud-vendor": "Select Vendor",
+    "Architecture": "Architecture",
+    "Package-Sizing": "Package Sizing",
+    "skip-manual": " SKIP TO MANUAL SELECTION",
+    "loading": "Loading...",
+    "error1": "Please ensure all required fields are selected before comparing",
+    "placeHolder": "Select Region",
+    "placeHolder1": "Select AppServer",
+    "tooltip": "Please select a Cloud Vendor first",
+    "compareAWS": "AWS Instance",
+    "containerData": "Container Data"
+  },
+  "pricing-report": {
+    "apply-filter": "Apply Filter",
+    "ShareReport": "Share Report",
+    "pdf": "Save PDF File",
+    "csv": " Save CSV File",
+    "note": "Note:",
+    "savemsg": "Changing the name will save it as new report. If you want to save this report, click Submit button without modifying the file name.",
+    "purchase": "Purchase Option",
+    "demand": "On Demand",
+    "standard-reserve": "Standard Reserved Instances",
+    "commitment": "Commitment Usage",
+    "none": "None",
+    "option": "Purchase Option",
+    "pay": "Pay as you go",
+    "year": "1 Year Reserved",
+    "3year": "3 Years Reserved",
+    "reservation": "Reservation Term",
+    "1year": "1 Year",
+    "3years": "3 Years",
+    "payment": "Payment Option",
+    "no-upfront": "No Upfront",
+    "partial": "Partial Upfront",
+    "all-upfront": "All Upfront",
+    "payment-option": "Payment Option",
+    "monthly": "Monthly",
+    "bill": " Bill of Materials"
+  },
+  "sidebar": {
+    "pricing-report": "Pricing Report",
+    "compare": "Compare",
+    "SAP": "Report",
+    "SAP_RISE": "SAP RISE",
+    "admin_panel": "Admin panel"
+  },
+  "LoadTempDeleteModal": {
+    "para": "Are you sure you want to Load Template Again ? Your Data Lost cannot be recovered.",
+    "delete": "Delete",
+    "continue": "Continue"
+  },
+  "compareInstance": {
+    "CPU": "CPU",
+    "RAM": "RAM",
+    "select-region": " Please select Region first",
+    "please-wait": "Please wait data is loading"
+  },
+  "loginSlider": {
+    "new-feature": "Introducing new features"
+  },
+  "MultipleApplicationServer": {
+    "option": "Select an option",
+    "empty": "Empty option",
+    "button": "Copy the Application Server"
+  },
+  "ButtonLoader": {
+    "loading": "Loading..."
+  },
+  "CustomButton": {
+    "Loading:": "Loading...",
+    "Cancel": "Cancel",
+    "Continue": "Continue",
+    "errormsg": "Ensure there is at least one additional record before attempting to delete this one."
+  },
+  "SizingReportUploadModal": {
+    "create-new": "Create New",
+    "NoSIDExist": "No System Exist",
+    "duplicatemsg": "This SID already exists in the report",
+    "updateMessage":"SID updated successfully!"
+  },
+  "delete-modals": {
+    "delete": "Delete",
+    "para": "Are you sure you want to delete",
+    "deleted": " Deleted ",
+    "cant-recover": "cannot be recovered.",
+    "deletemsg": " Are you sure you want to delete SID? Deleted SID cannot be recovered.",
+    "deletetitle": "Delete SID",
+    "no": "Cancel",
+    "deletemsg1": "  Are you sure you want to delete Hana DB? It will also remove SID and deleted SID cannot be recovered.",
+    "repoName": "Please enter report name"
+  },
+  "Qutation": {
+    "Storage": "Storage",
+    "Hours": "Hours",
+    "Quantity": "Quantity",
+    "TotalCost": "Total Cost",
+    "warning": "Warning:-",
+    "warningmsg": "Storage prices are not included",
+    "search": "Search by Name, Status or Platform"
+  },
+  "errorMessages": {
+    "warning": "In Database the Storage must be at least 10 GB more than the RAM.",
+    "warning1": "In App Server the Storage must be at least 10 GB.",
+    "in": "In",
+    "dberror": " SID - DB Server instances are required.",
+    "error": "Error:",
+    "counterror": "SID - DataBase Count is invalid.",
+    "drerror": "SID - In Disaster Recovery DataBase  Count is invalid.",
+    "primaryapp": "SID - Primary instance is required for App Server(s) in row",
+    "drapp": " SID - Disaster Recovery instance is required for App Server(s) in row",
+    "drappcount": "SID - Disaster Recovery  count cannot be null in App Server(s) in row ",
+    "drcounterror": "SID - Disaster Recovery  count cannot exceed primary server count for App Server(s) in row ",
+    "appCount": "SID - Count is invalid for Row in App Server(s)",
+    "AddyourEmail": "Add your Email",
+    "pleaseSelect": "Please select...",
+    "Report": "Report",
+    "AddTier": "Add Tier",
+    "TierName": "Tier Name",
+    "recorddelete": "Record Deleted Successfully",
+    "recordsave": "Record saved successfully",
+    "adError": "Instance ,Cpu & Ram is required,",
+    "storageError": "Storage space is required",
+    "errorInAd": "Error in Other Infrastructure",
+    "addemail": "Enter Email Address",
+    "reachedMaximumCountForCompare": "Maximum count for this feature is 3. Please log in to use this feature continuously."
+  }
+}

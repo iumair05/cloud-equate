@@ -1,0 +1,710 @@
+{
+  "title": "クラウドイコールとは何ですか?",
+  "uploadedData": "アップロードされたデータ",
+  "footer": {
+    "copyRight": "著作権",
+    "allRights": "クラウド同等。",
+    "contactus": "接触 ",
+    "followus": "フォローする ",
+    "language": "言語",
+    "phone": "電話 ：",
+    "email": "Eメール：",
+    "email1": "Eメール",
+    "address": "住所：",
+    "addressdetail": "レベル 39 マリーナ ベイ ファイナンシャル センター、タワー 210 マリーナ ブールバード シンガポール 018982",
+    "content": "私たちは、進化し続けるデジタル環境で企業の成功を支援することに専念する、ERP およびクラウド テクノロジーの専門家からなる情熱的なチームです。",
+    "content1": " ソフトウェアの提供元: ",
+    "content2": " カイゼンブルーPTE.",
+    "contentp2": "UEN: 201723447Z ",
+    "content3": "仕事量 ",
+    "product": "製品 ",
+    "pricing": "価格設定 ",
+    "features": "特徴",
+    "intigrations": "統合"
+  },
+  "menu": {
+    "home": "家",
+    "about": "について",
+    "contact": "接触",
+    "login": "ログイン",
+    "dashboard": "ダッシュボード",
+    "find_and_compare": "クイック比較",
+    "logout": "ログアウト"
+  },
+  "common": {
+    "messages": {
+      "error": {
+        "emailRequired": "メールアドレスは必須です",
+        "invalidEmail": "無効なメールアドレス",
+        "mustCompanyEmail": "企業メールである必要があります",
+        "applicationNumberInDr": "DR.",
+        "emailnotexist": "電子メールが存在しません"
+      },
+      "success": {}
+    },
+    "button": {
+      "submit": "提出する",
+      "back": "戻る",
+      "goHome": "家に帰れ",
+      "edit": "編集",
+      "delete": "消去",
+      "upload": "アップロード"
+    }
+  },
+  "pages": {
+    "loadTemplate": {
+      "primaryRegion": "主要な",
+      "backupRegion": "バックアップ",
+      "error": "テンプレートをロードする前にパッケージを選択してください。",
+      "primaryregion_error": "テンプレートを読み込む前に、プライマリ リージョンを選択してください。",
+      "backupregion_error": "テンプレートをロードする前に、バックアップ領域を選択してください。",
+      "NoPackageExist": "パッケージが存在しません",
+      "systemInfo": "システム情報",
+      "LoadTemplateHeading": "テンプレートのロード",
+      "loadtitle": "以下のテンプレートからレポートを自動的に生成します。",
+      "vendor": "クラウドベンダー",
+      "select-region": "地域を選択",
+      "archi": "建築",
+      "package": "パッケージのサイジング",
+      "button": "カスタムレポートの作成",
+      "loadTempBtn": "テンプレートのロード"
+    },
+    "ArchiOptions": {
+      "SAP": "SAP_RISE",
+      "SAP-Rise": "SAP ライズ",
+      "HIGHAVB": "高可用性",
+      "highAvb": "高可用性",
+      "COST": "COST_最適化",
+      "Cost": "コストの最適化"
+    },
+    "home": {
+      "title-main": "クラウド上のインフラストラクチャの設計と価格設定",
+      "title1": "クラウドイコール",
+      "title2": "インフラの比較・見積もり",
+      "title3": "クラウド上",
+      "description1": "インフラストラクチャのオプションを検討し、情報に基づいてクラウド ホスティング パートナーを選択してください。 ",
+      "description": "カスタムランドスケープのコストを設計および分析するか、業界テンプレートから選択します",
+      "sizeReportUpload": "サイジングレポートのアップロード",
+      "sizeReportContent": "使いやすい。",
+      "sizeReportContenttext": "すべての主要なプラットフォームにわたる検証済みインフラストラクチャのコストを比較します。",
+      "button": {
+        "continueWithoutSizing": "ファイルのサイズを変更せずに続行する"
+      },
+      "get": "  今すぐ始めましょう",
+      "configure": "構成とインフラストラクチャの見積もり",
+      "configdescrition": "コンピューティング、ストレージ、ネットワーキング、ツールなどを組み合わせて、ワークロードの要件に合わせます。",
+      "howitwork": " 使い方",
+      "cloudway": "あなたのビジネスに ",
+      "edge": "クラウドウェイズ・エッジ",
+      "howitworkdescrition": "合理化されたクラウド アーキテクチャとコスト評価: トップ クラウド ホスティング プロバイダーからのリアルタイムの価格データを利用して、認定されたインフラストラクチャとカスタマイズされた構成に向けたガイド付きの旅に乗り出し、状況に合わせたコストを簡単に分析および比較できるようにします。",
+      "partner": "検証済みのプラットフォームインフラストラクチャ",
+      "partnerdescription": "クラウド費用を見積もるためのシンプルなインターフェース。  ",
+      "ourPartner": "メジャー全体で比較する",
+      "Available": "利用可能なクラウドプロバイダー  ",
+      "ComingSoon": "近日公開予定の新しいプラットフォーム",
+      "platformvendors": "プラットフォームベンダー",
+      "email": "購読する",
+      "emailsubtitle": "更新情報を購読します。",
+      "step1": "ファイルの選択",
+      "addMore": "さらに追加",
+      "card1": " アップロード ",
+      "cardtitle": "",
+      "or": "または",
+      "addTier": "階層の追加",
+      "createSystems": "手動で作成する",
+      "step1Title": "HANA サイジング レポートをアップロードする",
+      "card1description": "既存のインフラストラクチャを CSV 形式でアップロードすると、当社の AI がインフラストラクチャをクラウド コンピューティング インスタンスにマッピングします。",
+      "carddescription1": "または要件を入力してください ",
+      "carddescription": "",
+      "dragDrop": "サイジング レポートのバッチ アップロード",
+      "step1ContactYourAdministator": "管理者に連絡し、ノート 1872170 に従ってテキスト形式で HANA サイジング レポートをリクエストしてください。",
+      "step1Post": "ステップバイステップのブログ投稿",
+      "step1Generate": "レポートの作成方法について説明します。 ",
+      "step2": "ガイド付き設計 ",
+      "step2title": "",
+      "step2Title": "ガイド付き設計 ",
+      "step2Description": "プロンプトに従って要件を収集します",
+      "step3": "価格設定の生成 ",
+      "step3title": "報告",
+      "step3Title": "レポートの生成",
+      "step3EmailYourPrice": "価格設定レポートを生成します。",
+      "step3ContactForm": "お問い合わせフォーム",
+      "step3Support": "お客様の要件に最適な取引を交渉するためのサポートを受けることができます。",
+      "uploadTitle": "  サイジング レポートをアップロードします。",
+      "message": {
+        "success": {
+          "fileUpload": "ファイルは正常にアップロードされました。",
+          "emailSaved": "メールは正常に保存されました"
+        }
+      }
+    },
+    "about": {
+      "title": "クラウドイコールとは何ですか?",
+      "description": "Cloud Equate は、クラウド上でランドスケープを運用するための同等のインフラストラクチャのコストベースを簡単に比較できる Web アプリです。",
+      "aboutCloudEquate": {
+        "title": "クラウドエクエイトについて",
+        "content": "インフラストラクチャ設計の複雑さを乗り越えることは、特に初めてソリューションをクラウドに移行しようとしている企業にとっては困難な場合があります。 ",
+        "button": "無料で始めましょう"
+      },
+      "aboutSimplifyingSap": {
+        "title": "インフラストラクチャ設計の簡素化",
+        "content": "CloudEquate は、複雑なものを管理可能なものに変換します。 "
+      },
+      "aboutWhyCloudEquate": {
+        "title": "なぜクラウドと同等なのか?",
+        "card1": {
+          "title": "シンプルさと ",
+          "title2": "スピード",
+          "content": "当社のユーザーフレンドリーなインターフェイスには、ガイド付き手順とベストプラクティステンプレートが付属しており、システムに精通している人なら誰でも、数回クリックするだけでカスタマイズされたインフラストラクチャを簡単に設計できます。"
+        },
+        "card2": {
+          "title": "コストの透明性 ",
+          "title2": "と比較",
+          "content": "クラウド ベンダー API との強力な統合により、さまざまなベンダーのコストを即座に比較し、最新の価格設定データに基づいて情報に基づいた意思決定を行うことができます。"
+        },
+        "card3": {
+          "title": "継続的  ",
+          "title2": "アップデート",
+          "content": "当社では、クラウド サービスからのライブ アップデートを活用して、当社のツールに最新の関連データが確実に反映され、意思決定プロセスを強化します。"
+        }
+      },
+      "lookingAhead": {
+        "title": "先を見据えて",
+        "content": "当社のロードマップには、主要なエンタープライズ アーキテクチャ ツールとの統合、機能の強化、業界内でのリーチの拡大が含まれています。",
+        "button": "無料で始めましょう"
+      },
+      "aboutEmail": {
+        "title": "インフラストラクチャの設計方法を変革する準備はできていますか?",
+        "content": "会社の電子メールを入力するだけで、無料で当社の製品にすぐにアクセスできます。"
+      }
+    },
+    "contact": {
+      "title": "お問い合わせ",
+      "description": "クラウド コストの比較についてご質問やサポートが必要ですか? ぜひお問い合わせください。AWS、Google Cloud、Microsoft Azure のどれを検討されている場合でも、情報に基づいた決定を下せるようお手伝いいたします。以下のフォームからご連絡いただければ、当社のチームがお客様のクラウド テクノロジーのニーズに喜んでお応えします。",
+      "form": {
+        "name": "名前",
+        "email": "Eメール",
+        "phone": "電話",
+        "message": "メッセージを書いてください"
+      },
+      "registerYourAccount": "アカウントを登録してください",
+      "button": {
+        "sendMessage": "メッセージを送る"
+      },
+      "message": {
+        "success": {
+          "thankyou": "ご連絡いただきありがとうございます。"
+        },
+        "validation": {
+          "email": "メールアドレスは必須です",
+          "name": "名前は必須です",
+          "message": "メッセージは必須です",
+          "phoneNumber": "電話番号は必須です",
+          "invalidPhoneNumber": "電話番号は (###-####-####) である必要があります",
+          "invalidEmail": "無効なメールアドレス"
+        }
+      }
+    },
+    "login": {
+      "title": "サインイン",
+      "companyEmail": "会社のメールアドレス",
+      "description": "電子メール アドレスを入力して、インフラストラクチャ料金計算ツールにログインしてください。",
+      "donthaveaccount": "アカウントをお持ちでない場合は、",
+      "signupnow": "今すぐサインアップ",
+      "form": {
+        "email": "メールアドレスを入力してください"
+      },
+      "button": {
+        "login": "ログイン"
+      },
+      "otp": {
+        "title": "OTP 検証",
+        "description": "メールアドレスに送信されたワンタイムパスワードを入力してください。",
+        "form": {
+          "otp": "ワンタイムパスワード",
+          "timeleft": "残り時間",
+          "recieve": " コードを受信しませんでしたか?",
+          "resendotp": " OTPを再送信する"
+        },
+        "button": {
+          "backToLogin": "戻る ログイン"
+        },
+        "message": {
+          "validation": {
+            "otp": "OTPは必須です",
+            "otpMust": "OTP は 6 桁である必要があります"
+          }
+        }
+      },
+      "slider": {
+        "title": "新機能の紹介",
+        "description1": "Kaizen Blue が提供する CloudEquate。",
+        "description2": "RISEとの契約交渉中?",
+        "description3": "どのプラットフォームが最もメリットをもたらしますか? "
+      },
+      "message": {
+        "success": {
+          "otpSent": "弊社のサービスをご利用いただきありがとうございます。 ",
+          "loggedIn": "ログイン成功！"
+        },
+        "validation": {
+          "email": "メールアドレスは必須です",
+          "invalidEmail": "無効なメールアドレス"
+        }
+      }
+    },
+    "manualInput": {
+      "form": {
+        "sid": "シド",
+        "sapsCategory": "カテゴリー",
+        "memoryRequirement": "必要なメモリ",
+        "memoryRequirementAfterOptimization": "最適化あり",
+        "memoryRequirementForShadowInstance": "シャドウインスタンス",
+        "reportname": "レポート名",
+        "pakagesizename": "パッケージ サイズ名 (一意)",
+        "tier": "階層",
+        "add": "SIDの追加",
+        "selectTier": "階層の選択"
+      },
+      "button": {
+        "sendMessage": "メッセージを送る"
+      },
+      "message": {
+        "success": {
+          "filledDetailSaved": "入力した情報は正常に保存されました。",
+          "Deleted": "層が正常に削除されました。"
+        },
+        "validation": {
+          "enterSid": "SIDを入力してください",
+          "entermemoryrequirment": "記憶を入力してください",
+          "sid": "SIDは必須です",
+          "sidAlphanumeric": "特殊文字は使用できません",
+          "sapsCategory": "Saps カテゴリは必須です",
+          "minimumLength": "最小長は 3 文字である必要があります",
+          "maximumLength": "最大長は 3 文字でなければなりません",
+          "memoryRequired": "メモリが必要です",
+          "memoryNumberOrDecimal": "メモリは数値または 10 進数値でなければなりません",
+          "withOptimizationNumberOrDecimal": "最適化を行う場合は、数値または 10 進数値を指定する必要があります",
+          "shadowInstanceNumberOrDecimal": "シャドウ インスタンスは数値または 10 進数値である必要があります",
+          "tier": "階層は必須です",
+          "tierNameAlphanumeric": "ティア名はアルファベットまたは英数字で構成できます"
+        }
+      }
+    },
+    "register": {
+      "title-register": "登録する",
+      "description": "続行するには登録してください。",
+      "form": {
+        "firstName": "ファーストネーム",
+        "lastName": "苗字",
+        "enterfirstName": "名を入力してください",
+        "enterlastName": "姓を入力してください",
+        "companyEmail": "会社のメールアドレス",
+        "jobTitle": "職務権限",
+        "companyName": "会社名",
+        "agreeTo": "に同意する",
+        "termsConditions": "利用規約",
+        "hearAboutFunding": "ここにサインアップして最新のオファーと割引を入手してください",
+        "signup": "サインアップ",
+        "freeuse": "完全に無料で使用できます",
+        "duplicate": "すでにアカウントをお持ちですか？"
+      },
+      "button": {
+        "register": "登録する"
+      },
+      "message": {
+        "success": {
+          "thankyou": "ご連絡いただきありがとうございます。",
+          "registerSuccessfully": "アプリケーションにご登録いただきありがとうございます。",
+          "norecordfound": " レコードが見つかりませんでした"
+        },
+        "validation": {
+          "name": "名前は必須です",
+          "companyEmail": "会社のメールアドレスは必須です",
+          "invalidEmail": "無効なメールアドレス",
+          "jobTitle": "職務内容は必須です",
+          "companyName": "会社名は必須です",
+          "agreeToTermCondition": "利用規約に同意する必要があります"
+        }
+      }
+    },
+    "termCondition": {
+      "termtitle": "利用規約",
+      "introduction": "導入",
+      "introductionDescription": "これらの Cloud Equate 利用規約 (「規約」) は、[Kaizen Blue] が提供するオンライン料金計算ツール (「サービス」) の使用に適用されます。",
+      "useOfService": "サービスの利用",
+      "useOfServiceDescription": "お客様は、合法的な目的でのみ、本規約に従って本サービスを使用することができます。",
+      "accuracyOfInformation": "情報の正確性",
+      "accuracyOfInformationDescription": "サービスによって提供される価格情報は、お客様が提供する情報に基づいており、一般的な情報提供のみを目的としています。 ",
+      "limitationOfLiability": "責任の制限",
+      "limitationOfLiabilityDescription": "いかなる場合においても、Kaizen Blue は、直接的、間接的、偶発的、懲罰的、結果的損害を含むがこれらに限定されない、本サービスの使用に起因または関連して生じるあらゆる損害に対して責任を負わないものとします。",
+      "changeOfTerms": "規約の変更",
+      "changeOfTermsDescription": "Kaizen Blue は、独自の裁量でいつでも本規約を変更または置き換える権利を留保します。",
+      "contactUs": "お問い合わせ",
+      "contactUsDescription": "これらの規約についてご質問がある場合は、support@kaizenblue.io までご連絡ください。"
+    },
+    "notFound": {
+      "notFound": "404",
+      "pageNotFound": "ページが見つかりません。",
+      "opps": "おっと！",
+      "pageDoesNotExists": "お探しのページは存在しません。",
+      "norecordfound": " レコードが見つかりませんでした"
+    },
+    "reports": {
+      "tableHead": {
+        "SID": "レポート名",
+        "reportFile": "プラットホーム",
+        "status": "状態",
+        "region": "地域",
+        "memoryRequirement": "メモリ要件",
+        "modifiedAt": "最終更新日",
+        "paymentoption": "支払いオプション",
+        "completedAt": "完了日",
+        "amount": "合計金額",
+        "isCompleted": "完了",
+        "action": "アクション",
+        "tier": "階層",
+        "name": "名前",
+        "Sid": "シド",
+        "memory": "メモリ",
+        "createNewReport": " 新しいレポートの作成",
+        "reports": "レポート"
+      },
+      "editReport": {
+        "uploadedData": "アップロードされたデータ",
+        "cloudVendor": "ステップ1",
+        "vendor": "クラウドベンダー",
+        "dbServerSelection": "ステップ2",
+        "applicationServerSelection": "ステップ3",
+        "primaryRegion": "一次地域",
+        "disasterRecoveryRegion": "災害復旧地域",
+        "deleteTier": "階層の削除"
+      },
+      "cloudVendor": {
+        "options": "オプション",
+        "cloudPlatformSelection": "クラウドプラットフォームの選択",
+        "validationError": "プライマリ リージョンとリカバリ リージョンは同じであってはなりません",
+        "cloudPlatformSelectionLabel": {
+          "primaryRegion": "一次地域",
+          "disasterRecoveryRegion": "災害復旧地域",
+          "reportError": "レポート名を空にすることはできません。",
+          "primaryError": "プライマリ リージョンは必須です。",
+          "regionerror": " 最初にプライマリ リージョンを選択してください。",
+          "backupregionError": "DRを含める場合はバックアップ領域が必要です。",
+          "locationInfo": "これらの地域では位置情報は利用できません。",
+          "drRegion": "災害復旧地域は、",
+          "km": "一次地域からはkm離れています。",
+          "appError": "アプリケーションサーバーが必要です。",
+          "DeleteRecord": "レコードの削除",
+          "DeleteRecordTitle": " ベンダーを変更してもよろしいですか?"
+        },
+        "optionsLabel": {
+          "includeHA": "HA を含めますか?",
+          "cleanUp": "掃除？",
+          "caterForShadowInstance": "シャドウインスタンスに対応しますか?",
+          "includeDR": "DR も含めますか?",
+          "includeLicense": "ライセンスを含む"
+        },
+        "message": {
+          "dataDeleted": "データは正常に削除されました。"
+        }
+      },
+      "dbServerSelection": {
+        "databaseInstanceType": "データベースインスタンスのタイプ",
+        "minimumInstanceTypeIs": "最小のインスタンス タイプは次のとおりです",
+        "recommendationAlert": "選択したクラウド ベンダーとバックアップ リージョンに使用できる適切なインスタンス タイプがありません。クラウド ベンダーとの可用性の交渉については、お問い合わせください。",
+        "cpuCount": "CPU数",
+        "memorySize": "メモリー容量",
+        "delete": "SIDの削除",
+        "addSid": "SIDの追加",
+        "copy": "SIDをコピーする",
+        "primary": "主要な",
+        "addAppServer": "アプリサーバーの追加",
+        "instance": "実例",
+        "cpu": "CPU(GB)",
+        "ram": "RAM(GB)",
+        "storage": "ストレージ(GB)",
+        "storageType": "ストレージの種類",
+        "storageCode": "ストレージコード",
+        "os": "OS",
+        "count": "カウント",
+        "app": "アプリ",
+        "dr": "DR"
+      },
+      "applicationServerSelection": {
+        "applicationServerSelection": "アプリケーションサーバーの選択",
+        "applicationServerCapacity": "アプリケーションサーバーの容量",
+        "applicationServerInstanceType": "アプリケーションサーバーインスタンスタイプ",
+        "numberOfApplicationServers": "アプリケーションサーバーの数",
+        "numberOfApplicationServersInDR": "DR 内のアプリケーション サーバーの数",
+        "selectAVendorAndRegionFirst": "最初にベンダーと地域を選択してください",
+        "applicationServerdrInstanceType": "アプリケーションサーバーのDRインスタンスタイプ"
+      },
+      "instanceSelection": {
+        "cloudOptions": "ステップ4",
+        "operatingSystem": "オペレーティング·システム",
+        "hanaDb": "ハナDB",
+        "applicationServer": "アプリケーション・サーバー",
+        "osLicenseModel": "OSライセンスモデル",
+        "tenancy": "テナント",
+        "purchaseOption": "購入オプション",
+        "reservationTerm": "予約期間",
+        "paymentOption": "支払いオプション"
+      },
+      "stepper": {
+        "saveAndNext": "保存して次へ",
+        "previous": "戻る",
+        "submit": "提出する",
+        "Next": "次",
+        "reportgeneration": "提出する"
+      },
+      "quotation": {
+        "tier": "階層",
+        "sid": "シド",
+        "region": "地域",
+        "instance": "サーバ",
+        "purpose": "目的",
+        "qualtity": "量",
+        "cpu": "CPU",
+        "memory": "メモリ",
+        "storage": "ストレージ",
+        "hour": "合計時間：",
+        "quantites": "総量：",
+        "hours": "料金(時間)",
+        "quantity": "価格(数量)",
+        "os": "OS",
+        "total": "合計",
+        "save": "保存",
+        "saveAs": "名前を付けて保存",
+        "reportNameRequired": "レポート名は必須です",
+        "enterReportName": "レポート名を入力してください",
+        "pricingReport": "部品表",
+        "reportNameMinValue": "最小 3 つの値 必須",
+        "reportNameMaxValue": "最大 3 つの値 必須",
+        "close": "近い",
+        "entersid": "SIDを入力してください",
+        "totalCost": "総費用：",
+        "emailrequire": "メールアドレスは必須です",
+        "validemail": "有効なメールアドレスを入力してください。",
+        "back": "戻る"
+      },
+      "pricingReport": {
+        "pricingReportFilter": "価格レポートフィルター",
+        "purchaseOption": "購入オプション",
+        "onDemand": "オンデマンド",
+        "onDemand1": "EC2 インスタンス節約プラン",
+        "onDemand2": "標準リザーブドインスタンス",
+        "commitment": "コミットメントの使用量",
+        "none": "なし",
+        "oneYear": "1年",
+        "threeYear": "3年",
+        "payAsYouGo": " 使った分だけ",
+        "1yearSavingPlan": "1年間の貯蓄プラン",
+        "3yearSavingPlan": "3 年間の貯蓄プラン",
+        "1YearReserved": "1年間予約済み",
+        "3YearReserved": "3年間予約済み",
+        "reservationTerm": "予約期間",
+        "1Year": "1年",
+        "3Year": "3年",
+        "paymentoption": "支払いオプション",
+        "noUpfront": "前払いなし",
+        "partialUpfront": "部分前払い",
+        "allUpfront": "すべて前払い",
+        "monthly": "毎月",
+        "message": {
+          "reportsave": "レポートは正常に保存されました。",
+          "resportshare": "レポートは正常に送信されました。",
+          "reportdel": "レポートは正常に削除されました。",
+          "reportclone": "レポートのクローンが正常に作成されました。"
+        }
+      }
+    },
+    "compare": {
+      "compare-title": "インフラストラクチャの検索と比較",
+      "compare": "比較する ",
+      "Region": "地域",
+      "Instance": "実例",
+      "CPU": "CPU",
+      "RAM": "ラム",
+      "gcpRegion": "GCP リージョン",
+      "azureRegion": "Azure リージョン",
+      "awsRegion": "AWS リージョン",
+      "cloudProvider": "クラウドプロバイダー",
+      "InstanceType": "インスタンスタイプ",
+      "InstanceTypeAWS": "AWS インスタンス",
+      "InstanceTypeGCP": "    GoogleクラウドVM",
+      "InstanceTypeAZURE": "Azure VM",
+      "GB": "GB",
+      "OS": "OS",
+      "Price": "価格",
+      "perhour": "1時間当たり",
+      "recommendation": "おすすめ",
+      "noRecomendation": "おすすめは見つかりませんでした",
+      "azure": "アズール"
+    },
+    "expiry": {
+      "title": "セッションの有効期限が切れ",
+      "subtitle": "セッションの有効期限が切れています。",
+      "button": "ログイン"
+    },
+    "Infrastructure": {
+      "addInstance": "インスタンスの追加"
+    }
+  },
+
+  "sap_rise":{
+      "sap_rise": "樹液上昇",
+      "search": "検索",
+      "show": "見せる",
+      "add": "追加",
+      "back": "戻る",
+      "system_size": "システムサイズ",
+      "selection": "選択",
+      "tableHead": {
+        "ID": "ID",
+        "serviceName": "サービス名",
+        "action": "アクション",
+        "usage_tire": "使用レベル",
+        "system_tire_prod": "システム層 PROD",
+        "system_tire_non_prod": "システム層 非PROD",
+        "selection": "選択"
+      },
+      "radio": {
+        "prod_label": "Prod",
+        "prod_value": "prod",
+        "non_prod_label": "非-Prod",
+        "non_prod_value": "non_prod"
+      }
+    },
+
+
+
+  "loadTemplate": {
+    "heading": "テンプレートのロード",
+    "para": "以下のテンプレートからレポートを自動的に生成します。",
+    "cloud-vendor": "クラウドベンダー",
+    "Architecture": "建築",
+    "Package-Sizing": "パッケージのサイジング",
+    "skip-manual": " 手動選択にスキップ",
+    "loading": "読み込み中...",
+    "error1": "比較する前に、すべての必須フィールドが選択されていることを確認してください",
+    "placeHolder": "地域の選択",
+    "placeHolder1": "アプリケーションサーバーを選択します",
+    "tooltip": "最初にクラウド ベンダーを選択してください",
+    "compareAWS": "AWS インスタンス",
+    "containerData": "コンテナデータ"
+  },
+  "pricing-report": {
+    "apply-filter": "フィルターを適用する",
+    "ShareReport": "シェアレポート",
+    "pdf": "PDFファイルを保存",
+    "csv": " CSVファイルの保存",
+    "note": "注記：",
+    "savemsg": "名前を変更すると、新しいレポートとして保存されます。",
+    "purchase": "購入オプション",
+    "demand": "オンデマンド",
+    "standard-reserve": "標準リザーブドインスタンス",
+    "commitment": "コミットメントの使用量",
+    "none": "なし",
+    "option": "購入オプション",
+    "pay": "使った分だけ",
+    "year": "1年間予約済み",
+    "3year": "3年間予約済み",
+    "reservation": "予約期間",
+    "1year": "1年",
+    "3years": "3年",
+    "payment": "支払いオプション",
+    "no-upfront": "前払いなし",
+    "partial": "部分前払い",
+    "all-upfront": "すべて前払い",
+    "payment-option": "支払いオプション",
+    "monthly": "毎月",
+    "bill": " 部品表"
+  },
+  "sidebar": {
+    "pricing-report": "価格レポート",
+    "compare": "インフラの比較",
+    "SAP": "報告",
+    "SAP_RISE": "SAP ライズ"
+  },
+  "LoadTempDeleteModal": {
+    "para": "テンプレートを再度ロードしてもよろしいですか?",
+    "delete": "消去",
+    "continue": "続く"
+  },
+  "compareInstance": {
+    "CPU": "CPU",
+    "RAM": "ラム",
+    "select-region": " 最初に地域を選択してください",
+    "please-wait": "データをロード中ですのでお待ちください"
+  },
+  "loginSlider": {
+    "new-feature": "新機能の紹介"
+  },
+  "MultipleApplicationServer": {
+    "option": "選択肢一つを選択してください",
+    "empty": "空のオプション",
+    "button": "アプリケーションサーバーをコピーする"
+  },
+  "ButtonLoader": {
+    "loading": "読み込み中..."
+  },
+  "CustomButton": {
+    "Loading:": "読み込み中...",
+    "Cancel": "キャンセル",
+    "Continue": "続く",
+    "errormsg": "このレコードを削除する前に、少なくとも 1 つの追加レコードがあることを確認してください。"
+  },
+  "SizingReportUploadModal": {
+    "create-new": "新しく作る",
+    "NoSIDExist": "SIDが存在しません",
+    "duplicatemsg": "この SID はレポート内にすでに存在します",
+    "updateMessage": "SID が正常に更新されました。"
+  },
+  "delete-modals": {
+    "delete": "消去",
+    "para": "消去してもよろしいですか",
+    "deleted": " 削除されました ",
+    "cant-recover": "回復することはできません。",
+    "deletemsg": " SID を削除してもよろしいですか?",
+    "deletetitle": "SIDの削除",
+    "no": "キャンセル",
+    "deletemsg1": "  Hana DB を削除してもよろしいですか? ",
+    "repoName": "レポート名を入力してください"
+  },
+  "Qutation": {
+    "Storage": "ストレージ",
+    "Hours": "時間",
+    "Quantity": "量",
+    "TotalCost": "総費用",
+    "warning": "警告：-",
+    "warningmsg": "保管料金は含まれておりません",
+    "search": "名前、ステータス、またはプラットフォームで検索"
+  },
+  "errorMessages": {
+    "warning": "データベースでは、ストレージは RAM より少なくとも 10 GB 大きい必要があります。",
+    "warning1": "App Server では、ストレージは少なくとも 10 GB である必要があります。",
+    "in": "で",
+    "dberror": " SID - DB サーバー インスタンスが必要です。",
+    "error": "エラー：",
+    "counterror": "SID - データベース数が無効です。",
+    "drerror": "SID - 災害復旧データベース数が無効です。",
+    "primaryapp": "SID - 行内のアプリケーションサーバーにはプライマリインスタンスが必要です",
+    "drapp": " SID - 連続したアプリサーバーにはディザスタリカバリインスタンスが必要です",
+    "drappcount": "SID - 行内のアプリケーション サーバーでディザスタ リカバリ数を null にすることはできません ",
+    "drcounterror": "SID - ディザスタ リカバリ数は、行内のアプリ サーバーのプライマリ サーバー数を超えることはできません ",
+    "appCount": "SID - アプリサーバーの行のカウントが無効です",
+    "AddyourEmail": "メールアドレスを追加",
+    "pleaseSelect": "選んでください...",
+    "Report": "報告",
+    "AddTier": "階層の追加",
+    "TierName": "ティア名",
+    "recorddelete": "レコードが正常に削除されました",
+    "recordsave": "レコードは正常に保存されました",
+    "adError": "インスタンス、CPU、RAMが必要です。",
+    "storageError": "保管スペースが必要です",
+    "errorInAd": "他のインフラストラクチャでのエラー",
+    "addemail": "メールアドレスを入力してください",
+    "reachedMaximumCountForCompare": "この機能の最大数は 3 です。この機能を継続的に使用するにはログインしてください。"
+  }
+}

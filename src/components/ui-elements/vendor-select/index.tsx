@@ -1,0 +1,1 @@
+export { default, default as VendorSelect } from "./vendor-select";

@@ -1,0 +1,710 @@
+{
+  "title": "Was ist Cloud Equate?",
+  "uploadedData": "Hochgeladene Daten",
+  "footer": {
+    "copyRight": "Urheberrechte ©",
+    "allRights": "Cloud Equate. ",
+    "contactus": "KONTAKT ",
+    "followus": "FOLGEN ",
+    "language": "SPRACHE",
+    "phone": "Telefon :",
+    "email": "Email:",
+    "email1": "Email",
+    "address": "Adresse:",
+    "addressdetail": "Ebene 39 Marina Bay Financial Centre, Tower 210 Marina Boulevard Singapur 018982",
+    "content": "Wir sind ein leidenschaftliches Team von ERP- und Cloud-Technologie-Experten, die sich dafür einsetzen, Unternehmen in der sich ständig weiterentwickelnden digitalen Landschaft zum Erfolg zu verhelfen.",
+    "content1": " Software bereitgestellt von:​ ",
+    "content2": " ​KAIZEN BLUE PTE. ",
+    "contentp2": "​UEN: 201723447Z ",
+    "content3": "Arbeitsbelastung ",
+    "product": "Produkt ",
+    "pricing": "Preisgestaltung ",
+    "features": "Merkmale",
+    "intigrations": "Integrationen"
+  },
+  "menu": {
+    "home": "Heim",
+    "about": "Um",
+    "contact": "Kontakt",
+    "login": "Anmeldung",
+    "dashboard": "Armaturenbrett",
+    "find_and_compare": "Schnellvergleich",
+    "logout": "Ausloggen"
+  },
+  "common": {
+    "messages": {
+      "error": {
+        "emailRequired": "E-Mail ist erforderlich",
+        "invalidEmail": "Ungültige E-Mail-Adresse",
+        "mustCompanyEmail": "Es muss sich um eine Unternehmens-E-Mail-Adresse handeln",
+        "applicationNumberInDr": "DR. ",
+        "emailnotexist": "E-Mail existiert nicht"
+      },
+      "success": {}
+    },
+    "button": {
+      "submit": "Einreichen",
+      "back": "Zurück",
+      "goHome": "Nach Hause gehen",
+      "edit": "Bearbeiten",
+      "delete": "Löschen",
+      "upload": "Hochladen"
+    }
+  },
+  "pages": {
+    "loadTemplate": {
+      "primaryRegion": "Primär",
+      "backupRegion": "Sicherung",
+      "error": "Bitte wählen Sie ein Paket aus, bevor Sie eine Vorlage laden.",
+      "primaryregion_error": "Bitte wählen Sie die primäre Region aus, bevor Sie eine Vorlage laden.",
+      "backupregion_error": "Bitte wählen Sie die Sicherungsregion aus, bevor Sie eine Vorlage laden.",
+      "NoPackageExist": "Es ist kein Paket vorhanden",
+      "systemInfo": "Systeminformationen",
+      "LoadTemplateHeading": "Vorlage laden",
+      "loadtitle": "Generieren Sie automatisch einen Bericht aus unseren untenstehenden Vorlagen.",
+      "vendor": "Cloud-Anbieter",
+      "select-region": "Regionen auswählen",
+      "archi": "Die Architektur",
+      "package": "Paketgröße",
+      "button": "Erstellen Sie einen benutzerdefinierten Bericht",
+      "loadTempBtn": "Vorlage laden"
+    },
+    "ArchiOptions": {
+      "SAP": "SAP_RISE",
+      "SAP-Rise": "SAP RISE",
+      "HIGHAVB": "HOHE VERFÜGBARKEIT",
+      "highAvb": "Hohe Verfügbarkeit",
+      "COST": "COST_OPTIMIZED",
+      "Cost": "Kostenoptimiert"
+    },
+    "home": {
+      "title-main": "Infrastrukturdesign und Preisgestaltung in der Cloud",
+      "title1": "WOLKE GLEICH",
+      "title2": "Vergleichen und schätzen Sie die Infrastruktur",
+      "title3": "AUF DER WOLKE",
+      "description1": "Entdecken Sie Ihre Infrastrukturoptionen und treffen Sie eine fundierte Wahl für Ihren Cloud-Hosting-Partner. ",
+      "description": "Entwerfen und analysieren Sie die Kosten für Ihre individuelle Landschaft oder wählen Sie aus unseren Branchenvorlagen",
+      "sizeReportUpload": "Hochladen des Größenberichts",
+      "sizeReportContent": "Benutzerfreundlich. ",
+      "sizeReportContenttext": "Vergleichen Sie die Kosten für verifizierte Infrastruktur auf allen wichtigen Plattformen. ",
+      "button": {
+        "continueWithoutSizing": "Fahren Sie ohne Größenänderungsdatei fort"
+      },
+      "get": "  Jetzt loslegen",
+      "configure": "Kostenvoranschlag für Konfiguration und Infrastruktur",
+      "configdescrition": "Kombinieren Sie Rechenleistung, Speicher, Netzwerk, Tools und mehr, um Ihren Workload-Anforderungen gerecht zu werden. ",
+      "howitwork": " Wie es funktioniert",
+      "cloudway": "Geben Sie Ihrem Unternehmen das ",
+      "edge": "Cloudways Edge",
+      "howitworkdescrition": "Optimierte Cloud-Architektur und Kostenbewertung: Nutzen Sie Echtzeit-Preisdaten von Top-Cloud-Hosting-Anbietern, um eine geführte Reise zu zertifizierter Infrastruktur und maßgeschneiderten Konfigurationen zu unternehmen, die es Ihnen ermöglicht, Kosten mühelos zu analysieren und an die Landschaft angepasst zu vergleichen.​",
+      "partner": "Verifizierte Plattforminfrastruktur",
+      "partnerdescription": "Eine einfache Schnittstelle zur Schätzung der Cloud-Ausgaben.  ",
+      "ourPartner": "Vergleichen Sie die Hauptfächer",
+      "Available": "Verfügbare Cloud-Anbieter  ",
+      "ComingSoon": "In Kürze erhältlich: Unsere neuen Plattformen",
+      "platformvendors": "Plattformanbieter",
+      "email": "ABONNIEREN",
+      "emailsubtitle": "Abonnieren Sie Updates.",
+      "step1": "Dateien auswählen",
+      "addMore": "Weitere hinzufügen",
+      "card1": " Hochladen ",
+      "cardtitle": "",
+      "or": "ODER",
+      "addTier": "Stufe hinzufügen",
+      "createSystems": "Manuell erstellen",
+      "step1Title": "Laden Sie HANA-Dimensionierungsberichte hoch",
+      "card1description": "Laden Sie Ihre vorhandene Infrastruktur im CSV-Format hoch und unsere KI ordnet Ihre Infrastruktur Cloud-Compute-Instanzen zu.",
+      "carddescription1": "​oder geben Sie Ihre Anforderungen ein ",
+      "carddescription": "",
+      "dragDrop": "Stapel-Upload von Größenberichten",
+      "step1ContactYourAdministator": "Wenden Sie sich an Ihren Administrator und fordern Sie einen HANA-Dimensionierungsbericht gemäß Hinweis 1872170 im Textformat an. ",
+      "step1Post": "Schritt-für-Schritt-Blogbeitrag",
+      "step1Generate": "wie der Bericht erstellt wird. ",
+      "step2": "Geführtes Design ",
+      "step2title": "",
+      "step2Title": "Geführtes Design ",
+      "step2Description": "Befolgen Sie die Anweisungen, um Ihre Anforderungen zu erfassen",
+      "step3": "Preise generieren ",
+      "step3title": "Bericht",
+      "step3Title": "Bericht generieren",
+      "step3EmailYourPrice": "Erstellen Sie Ihre Preisberichte. ",
+      "step3ContactForm": "Kontakt Formular",
+      "step3Support": "um Unterstützung bei der Aushandlung des besten Angebots für Ihre Anforderungen zu erhalten.",
+      "uploadTitle": "  Laden Sie Größenberichte hoch. ",
+      "message": {
+        "success": {
+          "fileUpload": "Die Datei wurde erfolgreich hochgeladen.",
+          "emailSaved": "E-Mail wurde erfolgreich gespeichert"
+        }
+      }
+    },
+    "about": {
+      "title": "Was ist Cloud Equate?",
+      "description": "Cloud Equate ist eine Web-App, mit der Sie die Kostenbasis für vergleichbare Infrastrukturen für den Betrieb Ihrer Landschaft in der Cloud einfach vergleichen können.",
+      "aboutCloudEquate": {
+        "title": "ÜBER CLOUD EQUATE",
+        "content": "Der Umgang mit der Komplexität des Infrastrukturdesigns kann entmutigend sein, insbesondere für Unternehmen, die ihre Lösungen zum ersten Mal in die Cloud migrieren möchten. ",
+        "button": "Starten Sie kostenlos durch"
+      },
+      "aboutSimplifyingSap": {
+        "title": "VEREINFACHUNG DES INFRASTRUKTURDESIGNS",
+        "content": "CloudEquate verwandelt das Komplizierte in das Überschaubare. "
+      },
+      "aboutWhyCloudEquate": {
+        "title": "WARUM IST CLOUD GLEICH?",
+        "card1": {
+          "title": "Einfachheit und ",
+          "title2": "Geschwindigkeit",
+          "content": "Unsere benutzerfreundliche Oberfläche verfügt über geführte Verfahren und Best-Practice-Vorlagen, sodass jeder, der mit Systemen vertraut ist, mit wenigen Klicks eine maßgeschneiderte Infrastruktur entwerfen kann."
+        },
+        "card2": {
+          "title": "Kostentransparenz ",
+          "title2": "und Vergleich",
+          "content": "Vergleichen Sie sofort die Kosten verschiedener Anbieter und treffen Sie fundierte Entscheidungen auf der Grundlage der neuesten Preisdaten dank unserer robusten Integration mit APIs von Cloud-Anbietern."
+        },
+        "card3": {
+          "title": "Kontinuierlich  ",
+          "title2": "Aktualisierung",
+          "content": "Wir nutzen Live-Updates von Cloud-Diensten, um sicherzustellen, dass unser Tool die aktuellsten und relevantesten Daten widerspiegelt und so Ihren Entscheidungsprozess verbessert. "
+        }
+      },
+      "lookingAhead": {
+        "title": "VORAUSSCHAUEN",
+        "content": "Unsere Roadmap umfasst die Integration mit wichtigen Unternehmensarchitektur-Tools, die Verbesserung unserer Fähigkeiten und die Erweiterung unserer Reichweite innerhalb der Branche. ",
+        "button": "Starten Sie kostenlos durch"
+      },
+      "aboutEmail": {
+        "title": "Sind Sie bereit, die Architektur Ihrer Infrastruktur zu verändern?",
+        "content": "Geben Sie einfach Ihre Firmen-E-Mail-Adresse an und erhalten Sie sofort und kostenlos Zugriff auf unser Produkt. "
+      }
+    },
+    "contact": {
+      "title": "Kontaktiere uns",
+      "description": "Haben Sie Fragen oder benötigen Sie Hilfe bei Ihrem Cloud-Kostenvergleich? Kontaktieren Sie uns! Egal, ob Sie Optionen bei AWS, Google Cloud oder Microsoft Azure erkunden, wir helfen Ihnen, fundierte Entscheidungen zu treffen. Kontaktieren Sie uns einfach über das untenstehende Formular und unser Team unterstützt Sie gerne bei Ihren Cloud-Technologieanforderungen.",
+      "form": {
+        "name": "Name",
+        "email": "Email",
+        "phone": "Telefon",
+        "message": "Schreibe deine Nachricht"
+      },
+      "registerYourAccount": "Registriere dein Konto",
+      "button": {
+        "sendMessage": "Nachricht senden"
+      },
+      "message": {
+        "success": {
+          "thankyou": "Danke, dass Sie uns kontaktiert haben. "
+        },
+        "validation": {
+          "email": "E-Mail ist erforderlich",
+          "name": "Name ist erforderlich",
+          "message": "Nachricht ist erforderlich",
+          "phoneNumber": "Telefonnummer ist erforderlich",
+          "invalidPhoneNumber": "Die Telefonnummer muss (###-####-####) sein.",
+          "invalidEmail": "Ungültige E-Mail-Adresse"
+        }
+      }
+    },
+    "login": {
+      "title": "anmelden",
+      "companyEmail": "Firmen-E-Mail",
+      "description": "Bitte geben Sie Ihre E-Mail-Adresse ein, um sich beim Infrastruktur-Preisrechner anzumelden.",
+      "donthaveaccount": "Sie haben noch kein Konto?",
+      "signupnow": "Jetzt registrieren",
+      "form": {
+        "email": "Geben sie ihre E-Mailadresse ein"
+      },
+      "button": {
+        "login": "Anmeldung"
+      },
+      "otp": {
+        "title": "OTP-Verifizierung",
+        "description": "Bitte geben Sie das Einmalpasswort ein, das Sie an Ihre E-Mail-Adresse erhalten haben.",
+        "form": {
+          "otp": "Einmaliges Passwort",
+          "timeleft": "Verbleibende Zeit",
+          "recieve": " Code nicht erhalten?",
+          "resendotp": " OTP erneut senden"
+        },
+        "button": {
+          "backToLogin": "Zurück Login"
+        },
+        "message": {
+          "validation": {
+            "otp": "OTP ist erforderlich",
+            "otpMust": "Das OTP muss 6-stellig sein"
+          }
+        }
+      },
+      "slider": {
+        "title": "Einführung neuer Funktionen",
+        "description1": "CloudEquate bereitgestellt von Kaizen Blue. ",
+        "description2": "Verhandeln Sie über einen RISE-Deal? ",
+        "description3": "Welche Plattform bietet Ihnen den größten Vorteil? "
+      },
+      "message": {
+        "success": {
+          "otpSent": "Vielen Dank, dass Sie unseren Service nutzen! ",
+          "loggedIn": "Anmeldung erfolgreich! "
+        },
+        "validation": {
+          "email": "E-Mail ist erforderlich",
+          "invalidEmail": "Ungültige E-Mail-Adresse"
+        }
+      }
+    },
+    "manualInput": {
+      "form": {
+        "sid": "SID",
+        "sapsCategory": "Kategorie",
+        "memoryRequirement": "Speicher erforderlich",
+        "memoryRequirementAfterOptimization": "Mit Optimierung",
+        "memoryRequirementForShadowInstance": "Schatteninstanz",
+        "reportname": "Berichtsname",
+        "pakagesizename": "Paketgrößenname (eindeutig)",
+        "tier": "Stufe",
+        "add": "SID hinzufügen",
+        "selectTier": "Wählen Sie Stufe aus"
+      },
+      "button": {
+        "sendMessage": "Nachricht senden"
+      },
+      "message": {
+        "success": {
+          "filledDetailSaved": "Ihre eingegebenen Informationen wurden erfolgreich gespeichert.",
+          "Deleted": "Stufe erfolgreich gelöscht."
+        },
+        "validation": {
+          "enterSid": "Geben Sie die SID ein",
+          "entermemoryrequirment": "Geben Sie „Speicher“ ein",
+          "sid": "SID ist erforderlich",
+          "sidAlphanumeric": "Sonderzeichen sind nicht erlaubt",
+          "sapsCategory": "Die Kategorie „Saps“ ist erforderlich",
+          "minimumLength": "Die Mindestlänge muss 3 Zeichen betragen",
+          "maximumLength": "Die maximale Länge muss 3 Zeichen betragen",
+          "memoryRequired": "Speicher ist erforderlich",
+          "memoryNumberOrDecimal": "Der Speicher muss eine Zahl oder ein Dezimalwert sein",
+          "withOptimizationNumberOrDecimal": "Bei der Optimierung muss es sich um eine Zahl oder einen Dezimalwert handeln",
+          "shadowInstanceNumberOrDecimal": "Die Schatteninstanz muss eine Zahl oder ein Dezimalwert sein",
+          "tier": "Stufe ist erforderlich",
+          "tierNameAlphanumeric": "Der Tiername kann aus Buchstaben oder alphanumerischen Zeichen bestehen"
+        }
+      }
+    },
+    "register": {
+      "title-register": "Registrieren",
+      "description": "Bitte registrieren Sie sich, um fortzufahren. ",
+      "form": {
+        "firstName": "Vorname",
+        "lastName": "Familienname, Nachname",
+        "enterfirstName": "Geben Sie den Vornamen ein",
+        "enterlastName": "Geben Sie den Nachnamen ein",
+        "companyEmail": "Firmen-E-Mail",
+        "jobTitle": "Tätigkeitsbereich",
+        "companyName": "Name der Firma",
+        "agreeTo": "Stimme zu",
+        "termsConditions": "Geschäftsbedingungen",
+        "hearAboutFunding": "Melden Sie sich hier an, um die neuesten Angebote und Rabatte zu erhalten",
+        "signup": "Melden Sie sich an",
+        "freeuse": "100 % kostenlose Nutzung",
+        "duplicate": "Sie haben bereits ein Konto?"
+      },
+      "button": {
+        "register": "Registrieren"
+      },
+      "message": {
+        "success": {
+          "thankyou": "Danke, dass Sie uns kontaktiert haben. ",
+          "registerSuccessfully": "Vielen Dank, dass Sie sich für unsere Bewerbung angemeldet haben! ",
+          "norecordfound": " Kein Eintrag gefunden"
+        },
+        "validation": {
+          "name": "Name ist erforderlich",
+          "companyEmail": "Firmen-E-Mail ist erforderlich",
+          "invalidEmail": "Ungültige E-Mail-Adresse",
+          "jobTitle": "Jobfunktion ist erforderlich",
+          "companyName": "Firmenname ist erforderlich",
+          "agreeToTermCondition": "Sie müssen den Allgemeinen Geschäftsbedingungen zustimmen"
+        }
+      }
+    },
+    "termCondition": {
+      "termtitle": "Geschäftsbedingungen",
+      "introduction": "Einführung",
+      "introductionDescription": "Diese Geschäftsbedingungen von Cloud Equate (die „Bedingungen“) regeln Ihre Nutzung des von [Kaizen Blue] bereitgestellten Online-Preisrechners (der „Service“). ",
+      "useOfService": "Nutzung des Dienstes",
+      "useOfServiceDescription": "Sie dürfen den Dienst nur für rechtmäßige Zwecke und in Übereinstimmung mit diesen Bedingungen nutzen. ",
+      "accuracyOfInformation": "Genauigkeit der Informationen",
+      "accuracyOfInformationDescription": "Die vom Dienst bereitgestellten Preisinformationen basieren auf den von Ihnen bereitgestellten Informationen und dienen nur allgemeinen Informationszwecken. ",
+      "limitationOfLiability": "Haftungsbeschränkung",
+      "limitationOfLiabilityDescription": "In keinem Fall haftet Kaizen Blue für Schäden, die sich aus oder im Zusammenhang mit der Nutzung des Dienstes ergeben, einschließlich, aber nicht beschränkt auf direkte, indirekte, zufällige, Straf- und Folgeschäden.",
+      "changeOfTerms": "Änderungen der Bedingungen",
+      "changeOfTermsDescription": "Kaizen Blue behält sich das Recht vor, diese Bedingungen jederzeit nach eigenem Ermessen zu ändern oder zu ersetzen. ",
+      "contactUs": "Kontaktiere uns",
+      "contactUsDescription": "Wenn Sie Fragen zu diesen Bedingungen haben, kontaktieren Sie uns bitte unter support@kaizenblue.io"
+    },
+    "notFound": {
+      "notFound": "404",
+      "pageNotFound": "Seite nicht gefunden.",
+      "opps": "Upps!",
+      "pageDoesNotExists": "Die gesuchte Seite existiert nicht.",
+      "norecordfound": " Kein Eintrag gefunden"
+    },
+    "reports": {
+      "tableHead": {
+        "SID": "Berichtsname",
+        "reportFile": "Plattform",
+        "status": "Status",
+        "region": "Region",
+        "memoryRequirement": "Speicherbedarf",
+        "modifiedAt": "Zuletzt bearbeitet",
+        "paymentoption": "Bezahlmöglichkeit",
+        "completedAt": "Abgeschlossen am",
+        "amount": "Gesamtmenge",
+        "isCompleted": "Vollendet",
+        "action": "Aktion",
+        "tier": "Stufe",
+        "name": "Name",
+        "Sid": "SID",
+        "memory": "Erinnerung",
+        "createNewReport": " Neuen Bericht erstellen",
+        "reports": "Berichte"
+      },
+      "editReport": {
+        "uploadedData": "Hochgeladene Daten",
+        "cloudVendor": "Schritt 1",
+        "vendor": "Cloud-Anbieter",
+        "dbServerSelection": "Schritt 2",
+        "applicationServerSelection": "Schritt 3",
+        "primaryRegion": "Primärregion",
+        "disasterRecoveryRegion": "Disaster-Recovery-Region",
+        "deleteTier": "Stufe löschen"
+      },
+      "cloudVendor": {
+        "options": "Optionen",
+        "cloudPlatformSelection": "Auswahl der Cloud-Plattform",
+        "validationError": "Primärregion und Wiederherstellungsregion sollten nicht identisch sein",
+        "cloudPlatformSelectionLabel": {
+          "primaryRegion": "Primärregion",
+          "disasterRecoveryRegion": "Disaster-Recovery-Region",
+          "reportError": "Der Berichtsname darf nicht leer sein.",
+          "primaryError": "Primärregion ist erforderlich.",
+          "regionerror": " Bitte wählen Sie zuerst die primäre Region aus.",
+          "backupregionError": "Wenn DR enthalten ist, ist eine Sicherungsregion erforderlich.",
+          "locationInfo": "Für diese Regionen sind keine Standortinformationen verfügbar.",
+          "drRegion": "Disaster Recovery-Region ist",
+          "km": "km von der Primärregion entfernt.",
+          "appError": "Anwendungsserver ist erforderlich.",
+          "DeleteRecord": "Aufzeichnung löschen",
+          "DeleteRecordTitle": " Sind Sie sicher, dass Sie den Anbieter wechseln möchten? "
+        },
+        "optionsLabel": {
+          "includeHA": "HA einschließen?",
+          "cleanUp": "Aufräumen?",
+          "caterForShadowInstance": "Für die Schatteninstanz sorgen?",
+          "includeDR": "DR einbeziehen?",
+          "includeLicense": "Lizenz einschließen"
+        },
+        "message": {
+          "dataDeleted": "Daten erfolgreich gelöscht."
+        }
+      },
+      "dbServerSelection": {
+        "databaseInstanceType": "Datenbankinstanztyp",
+        "minimumInstanceTypeIs": "Der minimale Instanztyp ist",
+        "recommendationAlert": "Für Ihren ausgewählten Cloud-Anbieter und Ihre Backup-Region sind keine geeigneten Instanztypen verfügbar. Bitte kontaktieren Sie uns für Unterstützung bei der Verhandlung der Verfügbarkeit mit Ihrem Cloud-Anbieter.",
+        "cpuCount": "CPU-Anzahl",
+        "memorySize": "Speichergröße",
+        "delete": "SID löschen",
+        "addSid": "SID hinzufügen",
+        "copy": "SID kopieren",
+        "primary": "Primär",
+        "addAppServer": "App-Server hinzufügen",
+        "instance": "Beispiel",
+        "cpu": "CPU(GB)",
+        "ram": "RAM (GB)",
+        "storage": "Speicher (GB)",
+        "storageType": "Speichertyp",
+        "storageCode": "Speichercode",
+        "os": "Betriebssystem",
+        "count": "Zählen",
+        "app": "App",
+        "dr": "DR"
+      },
+      "applicationServerSelection": {
+        "applicationServerSelection": "Auswahl des Anwendungsservers",
+        "applicationServerCapacity": "Kapazität des Anwendungsservers",
+        "applicationServerInstanceType": "Anwendungsserver-Instanztyp",
+        "numberOfApplicationServers": "Anzahl der Anwendungsserver",
+        "numberOfApplicationServersInDR": "Anzahl der Anwendungsserver in DR",
+        "selectAVendorAndRegionFirst": "Wählen Sie zunächst einen Anbieter und eine Region aus",
+        "applicationServerdrInstanceType": "Anwendungsserver-DR-Instanztyp"
+      },
+      "instanceSelection": {
+        "cloudOptions": "Schritt 4",
+        "operatingSystem": "Betriebssystem",
+        "hanaDb": "Hana DB",
+        "applicationServer": "Anwendungsserver",
+        "osLicenseModel": "Betriebssystemlizenzmodell",
+        "tenancy": "Mietverhältnis",
+        "purchaseOption": "Kaufoption",
+        "reservationTerm": "Reservierungsdauer",
+        "paymentOption": "Bezahlmöglichkeit"
+      },
+      "stepper": {
+        "saveAndNext": "Speichern weiter",
+        "previous": "Zurück",
+        "submit": "Einreichen",
+        "Next": "Nächste",
+        "reportgeneration": "Einreichen"
+      },
+      "quotation": {
+        "tier": "Stufe",
+        "sid": "SID",
+        "region": "Region",
+        "instance": "Server",
+        "purpose": "Zweck",
+        "qualtity": "Menge",
+        "cpu": "CPU",
+        "memory": "Erinnerung",
+        "storage": "Lagerung",
+        "hour": "Gesamtstunden:",
+        "quantites": "Gesamtmenge:",
+        "hours": "Preis (Stunden)",
+        "quantity": "Preis (Menge)",
+        "os": "Betriebssystem",
+        "total": "GESAMT",
+        "save": "Speichern",
+        "saveAs": "Speichern als",
+        "reportNameRequired": "Berichtsname erforderlich",
+        "enterReportName": "Geben Sie den Berichtsnamen ein",
+        "pricingReport": "Stückliste",
+        "reportNameMinValue": "mindestens 3 Werte erforderlich",
+        "reportNameMaxValue": "maximal 3 Werte Erforderlich",
+        "close": "Schließen",
+        "entersid": "Geben Sie die SID ein",
+        "totalCost": "Gesamtkosten:",
+        "emailrequire": "E-Mail ist erforderlich",
+        "validemail": "Geben sie eine gültige E-Mail-Adresse an.",
+        "back": "Zurück"
+      },
+      "pricingReport": {
+        "pricingReportFilter": "Preisberichtsfilter",
+        "purchaseOption": "Kaufoption",
+        "onDemand": "Auf Anfrage",
+        "onDemand1": "Sparplan für EC2-Instanzen",
+        "onDemand2": "Standardmäßig reservierte Instanzen",
+        "commitment": "Commitment-Nutzung",
+        "none": "Keiner",
+        "oneYear": "Ein Jahr",
+        "threeYear": "3 Jahre",
+        "payAsYouGo": " Zahlen Sie wenn sie hinausgehen",
+        "1yearSavingPlan": "1-Jahres-Sparplan",
+        "3yearSavingPlan": "3 Jahre Sparplan",
+        "1YearReserved": "1 Jahr reserviert",
+        "3YearReserved": "3 Jahre reserviert",
+        "reservationTerm": "Reservierungsdauer",
+        "1Year": "1 Jahr",
+        "3Year": "3 Jahre",
+        "paymentoption": "Bezahlmöglichkeit",
+        "noUpfront": "Keine Vorauszahlung",
+        "partialUpfront": "Teilweise im Voraus",
+        "allUpfront": "Alles im Voraus",
+        "monthly": "Monatlich",
+        "message": {
+          "reportsave": "Bericht erfolgreich gespeichert.",
+          "resportshare": "Bericht erfolgreich gesendet.",
+          "reportdel": "Bericht erfolgreich gelöscht.",
+          "reportclone": "Bericht erfolgreich geklont."
+        }
+      }
+    },
+
+    "compare": {
+      "compare-title": "Infrastruktur finden und vergleichen",
+      "compare": "Vergleichen ",
+      "Region": "Region",
+      "Instance": "Beispiel",
+      "CPU": "CPU",
+      "RAM": "RAM",
+      "gcpRegion": "GCP-Region",
+      "azureRegion": "Azure-Region",
+      "awsRegion": "AWS-Region",
+      "cloudProvider": "Cloud-Anbieter",
+      "InstanceType": "Instanztyp",
+      "InstanceTypeAWS": "AWS-Instanz",
+      "InstanceTypeGCP": "    Google Cloud-VM",
+      "InstanceTypeAZURE": "Azure-VM",
+      "GB": "GB",
+      "OS": "Betriebssystem",
+      "Price": "Preis",
+      "perhour": "pro Stunde",
+      "recommendation": "EMPFEHLUNG",
+      "noRecomendation": "Keine Empfehlung gefunden",
+      "azure": "AZURBLAU"
+    },
+
+    "sap_rise":{
+      "sap_rise": "Saftanstieg",
+      "search": "Suchen",
+      "show": "Zeigen",
+      "add": "Hinzufügen",
+      "back": "Zurück",
+      "system_size": "Systemgröße",
+      "selection": "Auswahl",
+      "tableHead": {
+        "ID": "AUSWEIS",
+        "serviceName": "Dienstname",
+        "action": "Aktion",
+        "usage_tire": "Nutzungsstufe",
+        "system_tire_prod": "Systemebene PROD",
+        "system_tire_non_prod": "Systemebene Nicht-PROD",
+        "selection": "Auswahl"
+      },
+      "radio": {
+        "prod_label": "Prod",
+        "prod_value": "prod",
+        "non_prod_label": "Nicht-Prod",
+        "non_prod_value": "nicht_prod"
+      }
+    },
+
+    "expiry": {
+      "title": "Sitzung abgelaufen",
+      "subtitle": "Ihre Sitzung ist abgelaufen. ",
+      "button": "Anmeldung"
+    },
+    "Infrastructure": {
+      "addInstance": "Instanz hinzufügen"
+    }
+  },
+  "loadTemplate": {
+    "heading": "Vorlage laden",
+    "para": "Generieren Sie automatisch einen Bericht aus unseren untenstehenden Vorlagen.",
+    "cloud-vendor": "Cloud-Anbieter",
+    "Architecture": "Die Architektur",
+    "Package-Sizing": "Paketgröße",
+    "skip-manual": " ZUR MANUELLEN AUSWAHL ÜBERSPRINGEN",
+    "loading": "Wird geladen...",
+    "error1": "Bitte stellen Sie vor dem Vergleich sicher, dass alle erforderlichen Felder ausgewählt sind",
+    "placeHolder": "Region wählen",
+    "placeHolder1": "Wählen Sie AppServer aus",
+    "tooltip": "Bitte wählen Sie zunächst einen Cloud-Anbieter aus",
+    "compareAWS": "AWS-Instanz",
+    "containerData": "Containerdaten"
+  },
+  "pricing-report": {
+    "apply-filter": "Filter anwenden",
+    "ShareReport": "Bericht teilen",
+    "pdf": "PDF-Datei speichern",
+    "csv": " CSV-Datei speichern",
+    "note": "Notiz:",
+    "savemsg": "Durch Ändern des Namens wird der Bericht als neuer Bericht gespeichert. ",
+    "purchase": "Kaufoption",
+    "demand": "Auf Anfrage",
+    "standard-reserve": "Standardmäßig reservierte Instanzen",
+    "commitment": "Commitment-Nutzung",
+    "none": "Keiner",
+    "option": "Kaufoption",
+    "pay": "Zahlen Sie wenn sie hinausgehen",
+    "year": "1 Jahr reserviert",
+    "3year": "3 Jahre reserviert",
+    "reservation": "Reservierungsdauer",
+    "1year": "1 Jahr",
+    "3years": "3 Jahre",
+    "payment": "Bezahlmöglichkeit",
+    "no-upfront": "Keine Vorauszahlung",
+    "partial": "Teilweise im Voraus",
+    "all-upfront": "Alles im Voraus",
+    "payment-option": "Bezahlmöglichkeit",
+    "monthly": "Monatlich",
+    "bill": " Stückliste"
+  },
+  "sidebar": {
+    "pricing-report": "Preisbericht",
+    "compare": "Vergleichen Sie Infra",
+    "SAP": "Bericht",
+    "SAP_RISE": "SAP RISE",
+    "admin_panel": "Admin pannel"
+  },
+  "LoadTempDeleteModal": {
+    "para": "Sind Sie sicher, dass Sie die Vorlage erneut laden möchten? ",
+    "delete": "Löschen",
+    "continue": "Weitermachen"
+  },
+  "compareInstance": {
+    "CPU": "CPU",
+    "RAM": "RAM",
+    "select-region": " Bitte wählen Sie zuerst die Region aus",
+    "please-wait": "Bitte warten, die Daten werden geladen"
+  },
+  "loginSlider": {
+    "new-feature": "Einführung neuer Funktionen"
+  },
+  "MultipleApplicationServer": {
+    "option": "Wähle eine Option",
+    "empty": "Leere Option",
+    "button": "Kopieren Sie den Anwendungsserver"
+  },
+  "ButtonLoader": {
+    "loading": "Wird geladen..."
+  },
+  "CustomButton": {
+    "Loading:": "Wird geladen...",
+    "Cancel": "Stornieren",
+    "Continue": "Weitermachen",
+    "errormsg": "Stellen Sie sicher, dass mindestens ein weiterer Datensatz vorhanden ist, bevor Sie versuchen, diesen zu löschen."
+  },
+  "SizingReportUploadModal": {
+    "create-new": "Erstelle neu",
+    "NoSIDExist": "Keine system vorhanden",
+    "duplicatemsg": "Diese SID ist bereits im Bericht vorhanden",
+    "updateMessage": "SID erfolgreich aktualisiert!"
+  },
+  "delete-modals": {
+    "delete": "Löschen",
+    "para": "Sind Sie sicher, dass Sie löschen möchten",
+    "deleted": " Gelöscht ",
+    "cant-recover": "kann nicht wiederhergestellt werden.",
+    "deletemsg": " Sind Sie sicher, dass Sie die SID löschen möchten? ",
+    "deletetitle": "SID löschen",
+    "no": "Stornieren",
+    "deletemsg1": "  Sind Sie sicher, dass Sie Hana DB löschen möchten? ",
+    "repoName": "Bitte geben Sie den Berichtsnamen ein"
+  },
+  "Qutation": {
+    "Storage": "Lagerung",
+    "Hours": "Std",
+    "Quantity": "Menge",
+    "TotalCost": "Gesamtkosten",
+    "warning": "Warnung:-",
+    "warningmsg": "Lagerpreise sind nicht inbegriffen",
+    "search": "Suchen Sie nach Name, Status oder Plattform"
+  },
+  "errorMessages": {
+    "warning": "In der Datenbank muss der Speicher mindestens 10 GB größer sein als der RAM.",
+    "warning1": "Im App Server muss der Speicher mindestens 10 GB betragen.",
+    "in": "In",
+    "dberror": " SID – DB-Serverinstanzen sind erforderlich.",
+    "error": "Fehler:",
+    "counterror": "SID – Datenbankanzahl ist ungültig.",
+    "drerror": "SID – In Disaster Recovery DataBase Count ist ungültig.",
+    "primaryapp": "SID – Primäre Instanz ist für App-Server in Reihe erforderlich",
+    "drapp": " SID – Disaster Recovery-Instanz ist für App-Server in Reihe erforderlich",
+    "drappcount": "SID – Die Anzahl der Notfallwiederherstellungen darf in den App-Servern in der Zeile nicht null sein ",
+    "drcounterror": "SID – Die Anzahl der Notfallwiederherstellungen darf die Anzahl der primären Server für App-Server in der Zeile nicht überschreiten ",
+    "appCount": "SID – Anzahl ist für Zeile in App-Server(n) ungültig",
+    "AddyourEmail": "Fügen Sie Ihre E-Mail hinzu",
+    "pleaseSelect": "Bitte auswählen...",
+    "Report": "Bericht",
+    "AddTier": "Stufe hinzufügen",
+    "TierName": "Tiername",
+    "recorddelete": "Datensatz erfolgreich gelöscht",
+    "recordsave": "Datensatz erfolgreich gespeichert",
+    "adError": "Instanz, CPU und Ram sind erforderlich,",
+    "storageError": "Speicherplatz ist erforderlich",
+    "errorInAd": "Fehler in anderer Infrastruktur",
+    "addemail": "E-Mail Adresse eingeben",
+    "reachedMaximumCountForCompare": "Die maximale Anzahl für diese Funktion beträgt 3. Bitte melden Sie sich an, um diese Funktion dauerhaft zu nutzen."
+  }
+}

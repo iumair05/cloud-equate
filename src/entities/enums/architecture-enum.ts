@@ -1,0 +1,5 @@
+export enum Architecture {
+    SAP = 'SAP RISE',
+    HIGHAVAILABILITY = 'HIGH AVAILABILITY',
+    COSTOPTIMIZED = 'COST OPTIMIZED',
+}
